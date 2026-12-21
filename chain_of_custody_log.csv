@@ -1,0 +1,5 @@
+Entry_No,Case_ID,Evidence_ID,Timestamp_UTC,Action_Performed,From_Custodian,To_Custodian,Storage_Medium,SHA256_Digest_Verified,Notes
+1,CASE-2026-MSDFR040-SIM,EV-001,2026-12-21T05:30:00Z,Simulated Reference Acquisition Generated,ESP32S3-NLFA-01 (Sim Model),MEHEK KAUNAIN SABA (26MSDFR040),Local Project Directory (03_Evidence_Dataset/),PENDING_RUN,Explicitly labelled SIMULATED_REFERENCE_DATA (seed 26040)
+2,CASE-2026-MSDFR040-SIM,EV-001,2026-12-21T05:36:10Z,Hash-Chain & SHA-256 Verification Executed,MEHEK KAUNAIN SABA (26MSDFR040),MEHEK KAUNAIN SABA (26MSDFR040),Read-Only Analysis Copy,YES,Original evidence untouched; tamper demo ran on isolated temp copy
+3,CASE-2026-MSDFR040-SIM,EV-001,2026-12-21T05:37:00Z,Forensic Statistical Analysis & Visualization,MEHEK KAUNAIN SABA (26MSDFR040),MEHEK KAUNAIN SABA (26MSDFR040),04_Analysis_Output/,YES,5 high-resolution figures + JSON/MD reports generated
+4,CASE-2026-MSDFR040-SIM,EV-001,2026-12-21T05:45:00Z,Packaged for Academic Submission Upload,MEHEK KAUNAIN SABA (26MSDFR040),Course Evaluator / Faculty Guide,ZIP Archive + MASTER_SHA256SUMS.txt,YES,Replace EV-001 with EV-LIVE-001 when submitting live hardware capture

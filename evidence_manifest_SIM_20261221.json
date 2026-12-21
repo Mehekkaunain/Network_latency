@@ -1,0 +1,47 @@
+{
+  "case_id": "CASE-2026-MSDFR040-SIM",
+  "register_number": "26MSDFR040",
+  "examiner_name": "MEHEK KAUNAIN SABA",
+  "device_id": "ESP32S3-NLFA-01",
+  "data_provenance": "SIMULATED_REFERENCE_DATA",
+  "simulation_seed": 26040,
+  "disclaimer": "Explicitly labelled simulated dataset generated for offline pipeline verification and reproducible forensic analysis. Replace with LIVE_ESP32S3_SERIAL_CAPTURE files when running hardware lab sessions.",
+  "test_phases": [
+    {
+      "phase": 1,
+      "seconds": "0-89",
+      "label": "Baseline Healthy 2.4 GHz Wi-Fi"
+    },
+    {
+      "phase": 2,
+      "seconds": "90-179",
+      "label": "Controlled Congestion & High Latency"
+    },
+    {
+      "phase": 3,
+      "seconds": "180-269",
+      "label": "Weak RF Signal & Packet Loss Burst"
+    },
+    {
+      "phase": 4,
+      "seconds": "270-359",
+      "label": "AP Disruption (BEACON_TIMEOUT) & Recovery"
+    }
+  ],
+  "start_utc": "2026-12-21T05:30:00.000Z",
+  "end_utc": "2026-12-21T05:36:00.000Z",
+  "total_records": 373,
+  "total_probes": 360,
+  "genesis_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "chain_tip_hash": "5e9fe74f00621771a26629aebb39703e7dee9cb6d11adf2ddec568ac3a73d99a",
+  "files": {
+    "evidence_session_SIM_20261221.jsonl": {
+      "sha256": "934ea6b21d95c152129dd575c0a46459ace4b6539bc03a3b13bd49b5e9d41a16",
+      "bytes": 240795
+    },
+    "evidence_session_SIM_20261221.csv": {
+      "sha256": "06a54704fa0f1074c2b88aba66b129cd66175ba5028ab7626f14b6ae6d4c9d60",
+      "bytes": 124284
+    }
+  }
+}
