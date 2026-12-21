@@ -1,0 +1,16 @@
+========================================================================
+  TAMPER-EVIDENCE DEMONSTRATION (ISOLATED TEMPORARY COPY)
+  Original evidence file is NEVER modified.
+========================================================================
+Original file SHA-256 : 934ea6b21d95c152129dd575c0a46459ace4b6539bc03a3b13bd49b5e9d41a16
+Tampered copy SHA-256 : c2af82c97db32c137e0e250e385ad4f1d487ba2e86d9ea24f79dda9dc1f2d424
+Modified field        : seq=26 rtt_ms changed from 13.76 -> 18.76
+------------------------------------------------------------------------
+  [FAIL] Seq 26 (line 26): RECORD TAMPERED (hash mismatch)!
+         Stored     : 3dfc8223d085bcffab1ec60f36036a5abac777f3d38bd1278fda8e34e2c1c9e8
+         Recomputed : 284bf2a6afbc45547a598e9e5e59e1cd369c24d27b9dbae42b3e198bbc71a810
+------------------------------------------------------------------------
+Records checked       : 373
+Integrity errors      : 1
+VERDICT               : FAIL - TAMPERING DETECTED SUCCESSFULLY!
+========================================================================

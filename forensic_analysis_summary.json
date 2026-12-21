@@ -1,0 +1,120 @@
+{
+  "case_id": "CASE-2026-MSDFR040-SIM",
+  "register_number": "26MSDFR040",
+  "examiner_name": "MEHEK KAUNAIN SABA",
+  "data_provenance": "SIMULATED_REFERENCE_DATA",
+  "source_file": "evidence_session_SIM_20261221.csv",
+  "source_sha256": "06a54704fa0f1074c2b88aba66b129cd66175ba5028ab7626f14b6ae6d4c9d60",
+  "start_utc": "2026-12-21T05:30:00.000Z",
+  "end_utc": "2026-12-21T05:36:00.000Z",
+  "total_records": 373,
+  "total_probes": 360,
+  "received_probes": 308,
+  "lost_probes": 52,
+  "overall_loss_pct": 14.44,
+  "availability_pct": 85.56,
+  "rtt_stats": {
+    "min_ms": 4.51,
+    "median_ms": 59.77,
+    "mean_ms": 75.25,
+    "std_ms": 71.06,
+    "p95_ms": 207.3,
+    "p99_ms": 317.79,
+    "max_ms": 325.45
+  },
+  "jitter_stats": {
+    "mean_ms": 29.74,
+    "max_ms": 80.84
+  },
+  "rssi_stats": {
+    "min_dbm": -86,
+    "mean_dbm": -59.76,
+    "max_dbm": -46
+  },
+  "rssi_rtt_correlation": {
+    "pearson_r": -0.3683,
+    "p_value": "2.496e-11"
+  },
+  "outage_count": 2,
+  "total_outage_duration_s": 29.0,
+  "mttr_seconds": 14.5,
+  "wifi_disconnect_count": 1,
+  "outages": [
+    {
+      "start_s": 292.059,
+      "end_s": 315.049,
+      "start_utc": "2026-12-21T05:34:52.059Z",
+      "end_utc": "2026-12-21T05:35:15.049Z",
+      "duration_s": 25.0,
+      "trigger": "ConsecutiveLosses=3"
+    },
+    {
+      "start_s": 334.043,
+      "end_s": 336.044,
+      "start_utc": "2026-12-21T05:35:34.043Z",
+      "end_utc": "2026-12-21T05:35:36.044Z",
+      "duration_s": 4.0,
+      "trigger": "ConsecutiveLosses=3"
+    }
+  ],
+  "anomaly_counts": {
+    "HIGH_LATENCY": 100,
+    "PACKET_LOSS": 27,
+    "WIFI_LINK_DOWN": 25,
+    "CRITICAL_LATENCY": 11
+  },
+  "phase_breakdown": [
+    {
+      "phase": "Phase 1: Baseline (0\u201389s)",
+      "total_probes": 90,
+      "received": 90,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "mean_rtt_ms": 14.37,
+      "median_rtt_ms": 14.41,
+      "p95_rtt_ms": 20.84,
+      "max_rtt_ms": 24.97,
+      "mean_jitter_ms": 3.94,
+      "mean_rssi_dbm": -51.03
+    },
+    {
+      "phase": "Phase 2: Congestion (90\u2013179s)",
+      "total_probes": 90,
+      "received": 84,
+      "lost": 6,
+      "loss_pct": 6.67,
+      "mean_rtt_ms": 156.15,
+      "median_rtt_ms": 137.77,
+      "p95_rtt_ms": 313.2,
+      "max_rtt_ms": 325.45,
+      "mean_jitter_ms": 60.74,
+      "mean_rssi_dbm": -56.96
+    },
+    {
+      "phase": "Phase 3: Weak RF & Loss (180\u2013269s)",
+      "total_probes": 90,
+      "received": 73,
+      "lost": 17,
+      "loss_pct": 18.89,
+      "mean_rtt_ms": 103.13,
+      "median_rtt_ms": 103.02,
+      "p95_rtt_ms": 148.85,
+      "max_rtt_ms": 184.41,
+      "mean_jitter_ms": 36.66,
+      "mean_rssi_dbm": -78.73
+    },
+    {
+      "phase": "Phase 4: AP Disruption & Recovery (270\u2013360s)",
+      "total_probes": 90,
+      "received": 61,
+      "lost": 29,
+      "loss_pct": 32.22,
+      "mean_rtt_ms": 20.32,
+      "median_rtt_ms": 16.94,
+      "p95_rtt_ms": 45.7,
+      "max_rtt_ms": 67.2,
+      "mean_jitter_ms": 16.85,
+      "mean_rssi_dbm": -67.06
+    }
+  ]
+}

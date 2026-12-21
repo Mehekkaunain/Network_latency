@@ -1,0 +1,21 @@
+========================================================================
+  26MSDFR040 - FORENSIC EVIDENCE INTEGRITY VERIFICATION REPORT
+========================================================================
+Evidence File : evidence_session_SIM_20261221.jsonl
+File SHA-256  : 934ea6b21d95c152129dd575c0a46459ace4b6539bc03a3b13bd49b5e9d41a16
+------------------------------------------------------------------------
+[1] File-Level SHA-256 Checksum Verification:
+  [PASS] evidence_session_SIM_20261221.jsonl -> 934ea6b21d95c152129dd575c0a46459ace4b6539bc03a3b13bd49b5e9d41a16
+  [PASS] evidence_session_SIM_20261221.csv -> 06a54704fa0f1074c2b88aba66b129cd66175ba5028ab7626f14b6ae6d4c9d60
+  [PASS] evidence_manifest_SIM_20261221.json -> 49fa7139542b6b1ae97e9e1e678b4994452eee66fac1716e229213b893974f12
+------------------------------------------------------------------------
+[2] Record-by-Record Hash-Chain & Sequence Verification:
+  [PASS] All 373 records passed sequence, prev_hash, and SHA-256 validation.
+  Chain Tip Hash : 5e9fe74f00621771a26629aebb39703e7dee9cb6d11adf2ddec568ac3a73d99a
+------------------------------------------------------------------------
+[3] Manifest Cross-Check:
+  [PASS] Chain tip matches manifest : True
+  [PASS] Record count matches manifest: True (373 vs 373)
+========================================================================
+OVERALL INTEGRITY VERDICT: VERIFIED - INTACT & ADMISSIBLE
+========================================================================
