@@ -1,0 +1,21 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporary / sensitive local overrides
+01_Firmware_ESP32S3/secrets.h
+*.tmp
+*.bak
+*.pcap
+*.pcapng
